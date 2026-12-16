@@ -2,7 +2,7 @@
     "name": "spacecatninja/bling",
     "description": "Because grey is for other people.",
     "type": "craft-plugin",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "proprietary",
     "keywords": [
         "craft",
