@@ -1,0 +1,47 @@
+{
+    "name": "spacecatninja/bling",
+    "description": "Because grey is for other people.",
+    "type": "craft-plugin",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "keywords": [
+        "craft",
+        "cms",
+        "craftcms",
+        "craft-plugin",
+        "control panel",
+        "gold"
+    ],
+    "authors": [
+        {
+            "name": "SPACECATNINJA",
+            "homepage": "https://www.spacecat.ninja"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "craftcms/cms": "^6.0.0-alpha"
+    },
+    "suggest": {
+        "spacecatninja/imager-x": "Adds a bling effect to Imager X transforms (Imagick only)."
+    },
+    "autoload": {
+        "psr-4": {
+            "SpaceCatNinja\\Bling\\": "src/"
+        }
+    },
+    "extra": {
+        "name": "Bling",
+        "handle": "bling",
+        "developer": "SPACECATNINJA",
+        "developerUrl": "https://www.spacecat.ninja",
+        "class": "SpaceCatNinja\\Bling\\Bling"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "craftcms/plugin-installer": true
+        }
+    }
+}
